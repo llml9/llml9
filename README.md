@@ -10,12 +10,12 @@ AI Engineer building enterprise AI solutions. Selected among the first cohort to
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python · SQL · Java · MATLAB
-**Generative AI:** LLMs · RAG · VLMs · Prompt Engineering · OCR · NLP · Speech-to-Text
-**Frameworks:** PyTorch · TensorFlow · Keras · Hugging Face · Scikit-learn · MediaPipe · NLTK · spaCy
-**Retrieval & Evaluation:** Qdrant · Vector Databases · Hybrid Search · Reranking
-**Backend & Deployment:** FastAPI · REST APIs · Linux · Nginx · systemd · AWS (ECS, Lambda) · Alibaba Cloud (ECS, FC) · Oracle Cloud Infrastructure (OCI)
-**Other:** Power BI · BPMN Modeling · OpenCV
+- **Languages:** Python · SQL · Java · MATLAB
+- **Generative AI:** LLMs · RAG · VLMs · Prompt Engineering · OCR · NLP · Speech-to-Text
+- **Frameworks:** PyTorch · TensorFlow · Keras · Hugging Face · Scikit-learn · MediaPipe · NLTK · spaCy
+- **Retrieval & Evaluation:** Qdrant · Vector Databases · Hybrid Search · Reranking
+- **Backend & Deployment:** FastAPI · REST APIs · Linux · Nginx · systemd · AWS (ECS, Lambda) · Alibaba Cloud (ECS, FC) · Oracle Cloud Infrastructure (OCI)
+- **Other:** Power BI · BPMN Modeling · OpenCV
 
 ## 📌 Featured Projects
 
