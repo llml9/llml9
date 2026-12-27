@@ -1,4 +1,4 @@
-رر# Hi, I'm Meead Alshaibani 👋
+# Hi, I'm Meead Alshaibani 👋
 
 **Artificial Intelligence Engineer | Data Scientist**
 
